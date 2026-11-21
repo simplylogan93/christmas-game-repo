@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://cbmbsmuxu1srr"]
+
+[ext_resource type="PackedScene" uid="uid://c73mic10apc5r" path="res://Assets/House1.tscn" id="1_2irst"]
+[ext_resource type="PackedScene" uid="uid://by037t7m7i4dj" path="res://Scenes/Santa.tscn" id="1_fgofq"]
+[ext_resource type="Texture2D" uid="uid://l1i7u4k3bfhg" path="res://Sprites/Backgrounds/Level Background - Sky.png" id="3_b2bpf"]
+[ext_resource type="Texture2D" uid="uid://dlyq42fw6h8yw" path="res://Sprites/Backgrounds/Level Background - Buildings.png" id="4_7lihs"]
+[ext_resource type="Texture2D" uid="uid://bmaduikukyw7t" path="res://Sprites/Backgrounds/Level Background - Houses.png" id="5_fgofq"]
+[ext_resource type="Texture2D" uid="uid://d35ro0g1yh1gt" path="res://Sprites/Level Elements/Level Background - Ground Snow.png" id="6_7lihs"]
+[ext_resource type="PackedScene" uid="uid://dwy7ksr2dhe1v" path="res://Assets/kill_zone.tscn" id="6_fgofq"]
+
+[node name="Game" type="Node2D" unique_id=1814348629]
+position = Vector2(-7, 504)
+
+[node name="Level" type="Node2D" parent="." unique_id=2040420926]
+
+[node name="House1" parent="Level" unique_id=1844270257 instance=ExtResource("1_2irst")]
+
+[node name="House2" parent="Level" unique_id=1397746406 instance=ExtResource("1_2irst")]
+position = Vector2(886, 0)
+
+[node name="House3" parent="Level" unique_id=2089236754 instance=ExtResource("1_2irst")]
+position = Vector2(1798, 7)
+
+[node name="House4" parent="Level" unique_id=461462233 instance=ExtResource("1_2irst")]
+position = Vector2(2697, 3)
+
+[node name="Santa" parent="Level" unique_id=688373387 instance=ExtResource("1_fgofq")]
+position = Vector2(108, 62)
+
+[node name="Camera2D" type="Camera2D" parent="Level/Santa" unique_id=921172404]
+position = Vector2(192, -96)
+limit_bottom = 1297
+position_smoothing_speed = 10.0
+
+[node name="Kill Zone" parent="Level" unique_id=977396365 instance=ExtResource("6_fgofq")]
+position = Vector2(2168, 241)
+
+[node name="Background" type="Node2D" parent="Level" unique_id=339260645]
+position = Vector2(-808, -504)
+
+[node name="Sky" type="Parallax2D" parent="Level/Background" unique_id=1191240780]
+scroll_scale = Vector2(0.1, 1)
+scroll_offset = Vector2(-160, -40)
+repeat_size = Vector2(1600, 0)
+
+[node name="Sky" type="Sprite2D" parent="Level/Background/Sky" unique_id=580616645]
+z_index = -2
+texture = ExtResource("3_b2bpf")
+centered = false
+
+[node name="Buildings" type="Parallax2D" parent="Level/Background" unique_id=1696066841]
+scroll_scale = Vector2(0.5, 1)
+repeat_size = Vector2(1600, 0)
+
+[node name="Buildings" type="Sprite2D" parent="Level/Background/Buildings" unique_id=2086024708]
+z_index = -2
+texture = ExtResource("4_7lihs")
+centered = false
+
+[node name="Houses" type="Parallax2D" parent="Level/Background" unique_id=1794793131]
+scroll_scale = Vector2(0.7, 1)
+repeat_size = Vector2(1600, 0)
+
+[node name="Houses" type="Sprite2D" parent="Level/Background/Houses" unique_id=1300295187]
+z_index = -2
+position = Vector2(0, 32)
+texture = ExtResource("5_fgofq")
+centered = false
+
+[node name="Ground Snow" type="Parallax2D" parent="Level/Background" unique_id=862078258]
+z_index = -1
+scroll_offset = Vector2(0, 112)
+repeat_size = Vector2(1600, 0)
+
+[node name="Ground Snow" type="Sprite2D" parent="Level/Background/Ground Snow" unique_id=1279295747]
+position = Vector2(0, 1000)
+texture = ExtResource("6_7lihs")
+centered = false

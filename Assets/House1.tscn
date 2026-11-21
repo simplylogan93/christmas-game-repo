@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://c73mic10apc5r"]
+
+[ext_resource type="Texture2D" uid="uid://c6jvra7qwdvyd" path="res://Sprites/Houses/House-1.png" id="1_6oopk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u4nar"]
+size = Vector2(634, 61.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gy4s5"]
+size = Vector2(115, 31.5)
+
+[node name="House1" type="Node2D" unique_id=1844270257]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=55957996]
+z_index = -1
+position = Vector2(-3, 0)
+texture = ExtResource("1_6oopk")
+centered = false
+
+[node name="Roof Collider" type="StaticBody2D" parent="." unique_id=159544836]
+position = Vector2(3, -2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Roof Collider" unique_id=1466250016]
+position = Vector2(320, 174)
+shape = SubResource("RectangleShape2D_u4nar")
+
+[node name="Chimney Collider" type="StaticBody2D" parent="." unique_id=523786653]
+position = Vector2(0, 3)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chimney Collider" unique_id=205781395]
+position = Vector2(557.5, 25.25)
+shape = SubResource("RectangleShape2D_gy4s5")
+one_way_collision = true
