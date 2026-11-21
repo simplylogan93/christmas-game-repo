@@ -16,19 +16,19 @@ position = Vector2(-7, 504)
 [node name="House1" parent="Level" unique_id=1844270257 instance=ExtResource("1_2irst")]
 
 [node name="House2" parent="Level" unique_id=1397746406 instance=ExtResource("1_2irst")]
-position = Vector2(886, 0)
+position = Vector2(857, 0)
 
 [node name="House3" parent="Level" unique_id=2089236754 instance=ExtResource("1_2irst")]
-position = Vector2(1798, 7)
+position = Vector2(1720, 7)
 
 [node name="House4" parent="Level" unique_id=461462233 instance=ExtResource("1_2irst")]
-position = Vector2(2697, 3)
+position = Vector2(2594, 6)
 
 [node name="House5" parent="Level" unique_id=1608912141 instance=ExtResource("1_2irst")]
-position = Vector2(3588, 0)
+position = Vector2(3485, 6)
 
 [node name="House6" parent="Level" unique_id=646781971 instance=ExtResource("1_2irst")]
-position = Vector2(4576, 0)
+position = Vector2(4373, 1)
 
 [node name="Santa" parent="Level" unique_id=688373387 instance=ExtResource("1_fgofq")]
 position = Vector2(108, 62)
