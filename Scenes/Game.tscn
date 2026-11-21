@@ -24,6 +24,9 @@ position = Vector2(1798, 7)
 [node name="House4" parent="Level" unique_id=461462233 instance=ExtResource("1_2irst")]
 position = Vector2(2697, 3)
 
+[node name="House5" parent="Level" unique_id=1608912141 instance=ExtResource("1_2irst")]
+position = Vector2(3588, 0)
+
 [node name="Santa" parent="Level" unique_id=688373387 instance=ExtResource("1_fgofq")]
 position = Vector2(108, 62)
 
