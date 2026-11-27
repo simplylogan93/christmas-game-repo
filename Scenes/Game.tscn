@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://c73mic10apc5r" path="res://Assets/House1.tscn" id="1_2irst"]
 [ext_resource type="PackedScene" uid="uid://by037t7m7i4dj" path="res://Scenes/Santa.tscn" id="1_fgofq"]
+[ext_resource type="PackedScene" uid="uid://ydlnxetiqnmn" path="res://Assets/House2.tscn" id="2_fgofq"]
 [ext_resource type="Texture2D" uid="uid://l1i7u4k3bfhg" path="res://Sprites/Backgrounds/Level Background - Sky.png" id="3_b2bpf"]
 [ext_resource type="Texture2D" uid="uid://dlyq42fw6h8yw" path="res://Sprites/Backgrounds/Level Background - Buildings.png" id="4_7lihs"]
 [ext_resource type="Texture2D" uid="uid://bmaduikukyw7t" path="res://Sprites/Backgrounds/Level Background - Houses.png" id="5_fgofq"]
@@ -31,6 +32,9 @@ position = Vector2(3485, 6)
 
 [node name="House6" parent="Level" unique_id=646781971 instance=ExtResource("1_2irst")]
 position = Vector2(4373, 1)
+
+[node name="House7" parent="Level" unique_id=496804399 instance=ExtResource("2_fgofq")]
+position = Vector2(5257, 2)
 
 [node name="Santa" parent="Level" unique_id=688373387 instance=ExtResource("1_fgofq")]
 position = Vector2(108, 62)

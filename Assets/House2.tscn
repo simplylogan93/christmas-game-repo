@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://ydlnxetiqnmn"]
+
+[ext_resource type="Texture2D" uid="uid://bmirp8eyb7kns" path="res://Sprites/Houses/House-Chimney-Swap.png" id="1_2xexk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u4nar"]
+size = Vector2(634, 61.5)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_2xexk"]
+load_path = "res://.godot/imported/Game Objects.png-e1eb09c1fd273ec524440ad63ef64549.ctex"
+
+[node name="House2" type="Node2D" unique_id=1844270257]
+
+[node name="House Sprite" type="Sprite2D" parent="." unique_id=55957996]
+z_index = -1
+position = Vector2(-3, 0)
+texture = ExtResource("1_2xexk")
+centered = false
+
+[node name="Roof Collider" type="StaticBody2D" parent="." unique_id=159544836]
+position = Vector2(-3, -2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Roof Collider" unique_id=1466250016]
+position = Vector2(320, 174)
+shape = SubResource("RectangleShape2D_u4nar")
+
+[node name="Reindeer Sprite" type="Sprite2D" parent="." unique_id=1661191896]
+position = Vector2(320, 58)
+texture = SubResource("CompressedTexture2D_2xexk")
+region_enabled = true
+region_rect = Rect2(5, 80, 556, 81)
