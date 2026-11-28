@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cbmbsmuxu1srr"]
 
 [ext_resource type="PackedScene" uid="uid://c73mic10apc5r" path="res://Assets/House1.tscn" id="1_2irst"]
+[ext_resource type="PackedScene" uid="uid://cw4xx71yn5pfb" path="res://Assets/cookie_collectable.tscn" id="1_bf53h"]
 [ext_resource type="PackedScene" uid="uid://by037t7m7i4dj" path="res://Scenes/Santa.tscn" id="1_fgofq"]
 [ext_resource type="PackedScene" uid="uid://ydlnxetiqnmn" path="res://Assets/House2.tscn" id="2_fgofq"]
 [ext_resource type="Texture2D" uid="uid://l1i7u4k3bfhg" path="res://Sprites/Backgrounds/Level Background - Sky.png" id="3_b2bpf"]
@@ -16,25 +17,79 @@ position = Vector2(-7, 504)
 
 [node name="Level" type="Node2D" parent="." unique_id=2040420926]
 
+[node name="Collectables 3" type="Node2D" parent="Level" unique_id=818763016]
+
+[node name="Cookie Collectable" parent="Level/Collectables 3" unique_id=1886384318 instance=ExtResource("1_bf53h")]
+position = Vector2(204, 118)
+
+[node name="Cookie Collectable2" parent="Level/Collectables 3" unique_id=1238817734 instance=ExtResource("1_bf53h")]
+position = Vector2(282, 118)
+
+[node name="Cookie Collectable3" parent="Level/Collectables 3" unique_id=2077801783 instance=ExtResource("1_bf53h")]
+position = Vector2(357, 118)
+
+[node name="Collectables 4" type="Node2D" parent="Level" unique_id=1084870816]
+position = Vector2(725, 0)
+
+[node name="Cookie Collectable" parent="Level/Collectables 4" unique_id=1151309731 instance=ExtResource("1_bf53h")]
+position = Vector2(204, 118)
+
+[node name="Cookie Collectable2" parent="Level/Collectables 4" unique_id=939323483 instance=ExtResource("1_bf53h")]
+position = Vector2(282, 118)
+
+[node name="Cookie Collectable3" parent="Level/Collectables 4" unique_id=22911260 instance=ExtResource("1_bf53h")]
+position = Vector2(357, 118)
+
+[node name="Collectables 5" type="Node2D" parent="Level" unique_id=443095069]
+position = Vector2(949, 0)
+
+[node name="Cookie Collectable" parent="Level/Collectables 5" unique_id=1042292514 instance=ExtResource("1_bf53h")]
+position = Vector2(204, 118)
+
+[node name="Cookie Collectable2" parent="Level/Collectables 5" unique_id=503837731 instance=ExtResource("1_bf53h")]
+position = Vector2(282, 118)
+
+[node name="Cookie Collectable3" parent="Level/Collectables 5" unique_id=731730696 instance=ExtResource("1_bf53h")]
+position = Vector2(357, 118)
+
+[node name="Collectables 6" type="Node2D" parent="Level" unique_id=1306339588]
+position = Vector2(1322, -117)
+
+[node name="Cookie Collectable" parent="Level/Collectables 6" unique_id=1000509906 instance=ExtResource("1_bf53h")]
+position = Vector2(204, 118)
+
+[node name="Cookie Collectable2" parent="Level/Collectables 6" unique_id=352827115 instance=ExtResource("1_bf53h")]
+position = Vector2(282, 118)
+
+[node name="Cookie Collectable3" parent="Level/Collectables 6" unique_id=975762683 instance=ExtResource("1_bf53h")]
+position = Vector2(357, 118)
+
 [node name="House1" parent="Level" unique_id=1844270257 instance=ExtResource("1_2irst")]
+metadata/_edit_lock_ = true
 
 [node name="House2" parent="Level" unique_id=1397746406 instance=ExtResource("1_2irst")]
 position = Vector2(857, 0)
+metadata/_edit_lock_ = true
 
 [node name="House3" parent="Level" unique_id=2089236754 instance=ExtResource("1_2irst")]
 position = Vector2(1720, 7)
+metadata/_edit_lock_ = true
 
 [node name="House4" parent="Level" unique_id=461462233 instance=ExtResource("1_2irst")]
 position = Vector2(2594, 6)
+metadata/_edit_lock_ = true
 
 [node name="House5" parent="Level" unique_id=1608912141 instance=ExtResource("1_2irst")]
 position = Vector2(3485, 6)
+metadata/_edit_lock_ = true
 
 [node name="House6" parent="Level" unique_id=646781971 instance=ExtResource("1_2irst")]
 position = Vector2(4373, 1)
+metadata/_edit_lock_ = true
 
 [node name="House7" parent="Level" unique_id=496804399 instance=ExtResource("2_fgofq")]
 position = Vector2(5257, 2)
+metadata/_edit_lock_ = true
 
 [node name="Santa" parent="Level" unique_id=688373387 instance=ExtResource("1_fgofq")]
 position = Vector2(108, 62)
@@ -46,33 +101,41 @@ position_smoothing_speed = 10.0
 
 [node name="Kill Zone" parent="Level" unique_id=977396365 instance=ExtResource("6_fgofq")]
 position = Vector2(2168, 241)
+metadata/_edit_lock_ = true
 
 [node name="Background" type="Node2D" parent="Level" unique_id=339260645]
 position = Vector2(-808, -504)
+metadata/_edit_lock_ = true
 
 [node name="Sky" type="Parallax2D" parent="Level/Background" unique_id=1191240780]
 scroll_scale = Vector2(0.1, 1)
 scroll_offset = Vector2(-160, -40)
 repeat_size = Vector2(1600, 0)
+metadata/_edit_lock_ = true
 
 [node name="Sky" type="Sprite2D" parent="Level/Background/Sky" unique_id=580616645]
 z_index = -2
+position = Vector2(77, 36)
 texture = ExtResource("3_b2bpf")
 centered = false
+metadata/_edit_lock_ = true
 
 [node name="Buildings" type="Parallax2D" parent="Level/Background" unique_id=1696066841]
 scroll_scale = Vector2(0.5, 1)
 repeat_size = Vector2(1600, 0)
+metadata/_edit_lock_ = true
 
 [node name="Buildings" type="Sprite2D" parent="Level/Background/Buildings" unique_id=2086024708]
 z_index = -2
 texture = ExtResource("4_7lihs")
 centered = false
+metadata/_edit_lock_ = true
 
 [node name="Houses" type="Parallax2D" parent="Level/Background" unique_id=1794793131]
 scroll_scale = Vector2(0.7, 1)
 scroll_offset = Vector2(0, 189)
 repeat_size = Vector2(1600, 0)
+metadata/_edit_lock_ = true
 
 [node name="Houses" type="Sprite2D" parent="Level/Background/Houses" unique_id=1300295187]
 z_index = -2
@@ -84,6 +147,7 @@ centered = false
 z_index = -1
 scroll_offset = Vector2(0, 112)
 repeat_size = Vector2(1600, 0)
+metadata/_edit_lock_ = true
 
 [node name="Ground Snow" type="Sprite2D" parent="Level/Background/Ground Snow" unique_id=1279295747]
 position = Vector2(0, 1000)
