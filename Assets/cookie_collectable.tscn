@@ -1,19 +1,58 @@
 [gd_scene format=3 uid="uid://cw4xx71yn5pfb"]
 
-[ext_resource type="Texture2D" uid="uid://cat1fwm7l2jvl" path="res://Sprites/Game Objects.png" id="1_1m1bq"]
 [ext_resource type="Script" uid="uid://clnr6xedtf2dk" path="res://Scripts/cookie_collectable.gd" id="2_gm6g4"]
+[ext_resource type="Texture2D" uid="uid://b5cqvnll2oqh4" path="res://Sprites/Game Objects/cookies-sheet.png" id="2_srv20"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5n15y"]
+atlas = ExtResource("2_srv20")
+region = Rect2(0, 0, 40, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_54iyx"]
+atlas = ExtResource("2_srv20")
+region = Rect2(40, 0, 40, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eea10"]
+atlas = ExtResource("2_srv20")
+region = Rect2(80, 0, 40, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1stgo"]
+atlas = ExtResource("2_srv20")
+region = Rect2(120, 0, 40, 40)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_awwja"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5n15y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_54iyx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eea10")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1stgo")
+}],
+"loop": 1,
+"name": &"cookie_state",
+"speed": 5.0
+}]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_gy4s5"]
-radius = 13.0
 
 [node name="Cookie Collectable" type="Sprite2D" unique_id=1886384318]
 z_index = 1
-texture = ExtResource("1_1m1bq")
-region_enabled = true
-region_rect = Rect2(340, 20, 40, 49)
+region_rect = Rect2(410, 10, 25, 25)
 script = ExtResource("2_gm6g4")
 
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=687166402]
+position = Vector2(2, -2)
+sprite_frames = SubResource("SpriteFrames_awwja")
+animation = &"cookie_state"
+
 [node name="Area2D" type="Area2D" parent="." unique_id=1049016883]
+position = Vector2(0, 7)
 collision_layer = 4
 collision_mask = 2
 
