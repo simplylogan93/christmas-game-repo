@@ -19,6 +19,11 @@ func _physics_process(delta):
 	
 	if not gameOver:
 		
+		# Set idle state when on floor and not moving
+		if velocity == Vector2.ZERO && is_on_floor():
+			anim.play("Idle")
+			pass
+			
 		# Add the gravity.
 		if not is_on_floor():
 			velocity.y += gravity * delta
@@ -39,11 +44,9 @@ func _physics_process(delta):
 			get_node("AnimatedSprite2D").flip_h = false
 		if direction:
 			velocity.x = direction * SPEED
-			if anim.current_animation != "Jump":
+			if is_on_floor && anim.current_animation != "Jump":
 				anim.play("Run")
 		else:
 			velocity.x = move_toward(velocity.x, 0, SPEED)
-			if anim.current_animation != "Jump":
-				anim.play("Idle")
 
 	move_and_slide()
