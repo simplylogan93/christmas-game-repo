@@ -36,15 +36,18 @@ func _physics_process(delta):
 		# Get the input direction and handle the movement/deceleration.
 		# As good practice, you should replace UI actions with custom gameplay actions.
 		var direction = Input.get_axis("ui_left", "ui_right")
-	
+		
+		# Flip sprite when facing left/right
 		if direction == -1:
 			get_node("AnimatedSprite2D").flip_h = true
 		
 		if direction == 1:
 			get_node("AnimatedSprite2D").flip_h = false
+			
+		# Movement
 		if direction:
 			velocity.x = direction * SPEED
-			if is_on_floor && anim.current_animation != "Jump":
+			if anim.current_animation != "Jump":
 				anim.play("Run")
 		else:
 			velocity.x = move_toward(velocity.x, 0, SPEED)
