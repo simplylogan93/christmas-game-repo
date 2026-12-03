@@ -5,7 +5,7 @@
 [sub_resource type="LabelSettings" id="LabelSettings_u4nar"]
 font_size = 25
 
-[node name="Control" type="Control" unique_id=982083642]
+[node name="UI" type="Control" unique_id=982083642]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 3
 anchors_preset = 15
