@@ -14,5 +14,5 @@ func _process(delta: float) -> void:
 		else:
 			counter -= 1
 			counter_text.text = str(counter)
-		
+	
 		

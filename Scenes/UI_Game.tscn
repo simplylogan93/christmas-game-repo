@@ -1,11 +1,14 @@
 [gd_scene format=3 uid="uid://dy1ufs45ejufi"]
 
 [ext_resource type="Script" uid="uid://c3rbs7y8ioj5h" path="res://Scripts/ui_game.gd" id="1_tjynm"]
+[ext_resource type="Script" uid="uid://brxn1b08rts8p" path="res://Scripts/press_example.gd" id="2_p6tfs"]
+[ext_resource type="Script" uid="uid://cxw1yoiw0odub" path="res://Scripts/toggle_example.gd" id="3_vrg5o"]
+[ext_resource type="Script" uid="uid://kk5itg2viiqq" path="res://Scripts/menu_buttom_example.gd" id="4_m5j6g"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_u4nar"]
 font_size = 25
 
-[node name="Control" type="Control" unique_id=982083642]
+[node name="UI" type="Control" unique_id=982083642]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 3
 anchors_preset = 15
@@ -14,6 +17,30 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_tjynm")
+
+[node name="Basic Progress Bar" type="HBoxContainer" parent="." unique_id=809683258]
+custom_maximum_size = Vector2(0, -1)
+layout_mode = 0
+offset_left = 172.8
+offset_top = 103.2
+offset_right = 172.8
+offset_bottom = 153.2
+
+[node name="LeftButton" type="Button" parent="Basic Progress Bar" unique_id=1626522249]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+text = "-"
+
+[node name="ProgressBar" type="ProgressBar" parent="Basic Progress Bar" unique_id=970414108]
+custom_maximum_size = Vector2(100, -1)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+
+[node name="RightButton" type="Button" parent="Basic Progress Bar" unique_id=734942955]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+text = "+"
 
 [node name="Counter Title" type="Label" parent="." unique_id=396260726]
 unique_name_in_owner = true
@@ -34,3 +61,63 @@ offset_right = 628.0
 offset_bottom = 59.0
 text = "0"
 label_settings = SubResource("LabelSettings_u4nar")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2006713949]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.15
+anchor_top = 0.15
+anchor_right = 0.85
+anchor_bottom = 0.85
+offset_left = 76.8
+offset_top = 25.199997
+offset_right = 435.2
+offset_bottom = 142.79999
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="PressExample" type="HBoxContainer" parent="VBoxContainer" unique_id=944250523]
+layout_mode = 2
+script = ExtResource("2_p6tfs")
+
+[node name="PressMe" type="Button" parent="VBoxContainer/PressExample" unique_id=214080866]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+text = "Press Me!"
+
+[node name="PressMe Text" type="Label" parent="VBoxContainer/PressExample" unique_id=1794120150]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Button Not Pressed"
+
+[node name="ToggleExample" type="HBoxContainer" parent="VBoxContainer" unique_id=491312552]
+layout_mode = 2
+script = ExtResource("3_vrg5o")
+
+[node name="ToggleMe" type="Button" parent="VBoxContainer/ToggleExample" unique_id=1964449131]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+toggle_mode = true
+text = "Toggle Me!"
+
+[node name="ToggleMe Text" type="Label" parent="VBoxContainer/ToggleExample" unique_id=351685224]
+unique_name_in_owner = true
+layout_mode = 2
+text = "OFF"
+
+[node name="MenuButtomExample" type="HBoxContainer" parent="VBoxContainer" unique_id=1062463887]
+layout_mode = 2
+script = ExtResource("4_m5j6g")
+
+[node name="MenuButton" type="Button" parent="VBoxContainer/MenuButtomExample" unique_id=1597594904]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+text = "START GAME"
+
+[node name="MenuButtonText" type="Label" parent="VBoxContainer/MenuButtomExample" unique_id=1129041909]
+layout_mode = 2
+text = "A button that changes the scene"
+
+[connection signal="pressed" from="VBoxContainer/PressExample/PressMe" to="VBoxContainer/PressExample" method="_on_press_me_pressed"]
+[connection signal="toggled" from="VBoxContainer/ToggleExample/ToggleMe" to="VBoxContainer/ToggleExample" method="_on_toggle_me_toggled"]
+[connection signal="pressed" from="VBoxContainer/MenuButtomExample/MenuButton" to="VBoxContainer/MenuButtomExample" method="_on_menu_button_pressed"]
