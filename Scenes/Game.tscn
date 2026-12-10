@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cbmbsmuxu1srr"]
 
 [ext_resource type="PackedScene" uid="uid://c73mic10apc5r" path="res://Assets/House1.tscn" id="1_2irst"]
+[ext_resource type="PackedScene" uid="uid://dy1ufs45ejufi" path="res://Scenes/UI_Game.tscn" id="1_71axn"]
 [ext_resource type="PackedScene" uid="uid://cw4xx71yn5pfb" path="res://Assets/cookie_collectable.tscn" id="1_bf53h"]
 [ext_resource type="PackedScene" uid="uid://by037t7m7i4dj" path="res://Scenes/Santa.tscn" id="1_fgofq"]
 [ext_resource type="PackedScene" uid="uid://ydlnxetiqnmn" path="res://Assets/House2.tscn" id="2_fgofq"]
@@ -93,6 +94,13 @@ metadata/_edit_lock_ = true
 
 [node name="Santa" parent="Level" unique_id=688373387 instance=ExtResource("1_fgofq")]
 position = Vector2(108, 62)
+
+[node name="UI" parent="Level/Santa" unique_id=982083642 instance=ExtResource("1_71axn")]
+unique_name_in_owner = true
+offset_left = -128.0
+offset_top = -339.0
+offset_right = -28.0
+offset_bottom = -339.0
 
 [node name="Camera2D" type="Camera2D" parent="Level/Santa" unique_id=921172404]
 position = Vector2(192, -96)

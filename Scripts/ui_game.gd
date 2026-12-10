@@ -1,18 +1,9 @@
 extends Control
 
-@onready var counter_text: Label = %"Counter Text"
-var counter: int = 0
+@onready var cookie_count: Label = $"Cookie Title/Cookie Count"
+var counter_cookies: int = 0
 
-func _process(delta: float) -> void:
-	if Input.is_action_just_pressed("ui_up"):
-		counter += 1
-		counter_text.text = str(counter)
-		
-	if Input.is_action_just_pressed("ui_down"):
-		if counter == 0:
-			counter = 0
-		else:
-			counter -= 1
-			counter_text.text = str(counter)
-	
+func updateCount() -> void:
+	counter_cookies += 1
+	cookie_count.text = str(counter_cookies)
 		
