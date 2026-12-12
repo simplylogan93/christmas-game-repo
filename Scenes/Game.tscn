@@ -97,10 +97,10 @@ position = Vector2(108, 62)
 
 [node name="UI" parent="Level/Santa" unique_id=982083642 instance=ExtResource("1_71axn")]
 unique_name_in_owner = true
-offset_left = -128.0
-offset_top = -339.0
-offset_right = -28.0
-offset_bottom = -339.0
+offset_left = -127.0
+offset_top = -340.0
+offset_right = -27.0
+offset_bottom = -340.0
 
 [node name="Camera2D" type="Camera2D" parent="Level/Santa" unique_id=921172404]
 position = Vector2(192, -96)
