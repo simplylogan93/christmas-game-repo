@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://cpnisdyypttyq"]
+
+[ext_resource type="Texture2D" uid="uid://e32p8cijlews" path="res://Sprites/UI Elements/MenuBackground.png" id="1_dtjgx"]
+[ext_resource type="Texture2D" uid="uid://c2af2n44v6amp" path="res://Sprites/UI Elements/SantaDelivery-Logo.png" id="2_1mgf4"]
+[ext_resource type="Texture2D" uid="uid://det80m5q6lygt" path="res://Sprites/UI Elements/BTN_Play/play_btn.png" id="3_a58wm"]
+[ext_resource type="Texture2D" uid="uid://cc7prgpp3unok" path="res://Sprites/UI Elements/BTN_Play/play_btn_1.png" id="4_fdf6w"]
+[ext_resource type="Texture2D" uid="uid://c5632ppx0l1f7" path="res://Sprites/UI Elements/BTN_Play/play_btn_2.png" id="4_ovfan"]
+[ext_resource type="Texture2D" uid="uid://cem0yjc3xuork" path="res://Sprites/UI Elements/BTN_Help/help_btn.png" id="6_bnuwy"]
+[ext_resource type="Texture2D" uid="uid://db0ld0enwvocy" path="res://Sprites/UI Elements/BTN_Help/help_btn_2.png" id="7_vpi4t"]
+[ext_resource type="Texture2D" uid="uid://dr4p18cdax78y" path="res://Sprites/UI Elements/BTN_Help/help_btn_1.png" id="8_qj7h2"]
+
+[node name="Menu UI" type="Control" unique_id=1980670348]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="background" type="TextureRect" parent="." unique_id=1372654590]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.97300005
+anchor_bottom = 0.975
+offset_right = 0.27996826
+texture = ExtResource("1_dtjgx")
+
+[node name="logo" type="TextureRect" parent="." unique_id=1954716161]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 88.0
+offset_right = 501.0
+offset_bottom = 238.0
+texture = ExtResource("2_1mgf4")
+
+[node name="Main Menu Buttons" type="VBoxContainer" parent="." unique_id=360154396]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -110.0
+offset_top = -8.0
+offset_right = 110.0
+offset_bottom = 206.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Play Button" type="TextureButton" parent="Main Menu Buttons" unique_id=1583877008]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+texture_normal = ExtResource("3_a58wm")
+texture_pressed = ExtResource("4_ovfan")
+texture_hover = ExtResource("4_fdf6w")
+
+[node name="Help Button" type="TextureButton" parent="Main Menu Buttons" unique_id=1588996031]
+layout_mode = 2
+texture_normal = ExtResource("6_bnuwy")
+texture_pressed = ExtResource("7_vpi4t")
+texture_hover = ExtResource("8_qj7h2")
