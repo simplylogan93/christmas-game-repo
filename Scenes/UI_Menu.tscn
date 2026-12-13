@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cpnisdyypttyq"]
 
 [ext_resource type="Texture2D" uid="uid://e32p8cijlews" path="res://Sprites/UI Elements/MenuBackground.png" id="1_dtjgx"]
+[ext_resource type="Script" uid="uid://b0jnp8iewssmq" path="res://Scripts/ui_menu.gd" id="1_o6dq4"]
 [ext_resource type="Texture2D" uid="uid://c2af2n44v6amp" path="res://Sprites/UI Elements/SantaDelivery-Logo.png" id="2_1mgf4"]
 [ext_resource type="Texture2D" uid="uid://det80m5q6lygt" path="res://Sprites/UI Elements/BTN_Play/play_btn.png" id="3_a58wm"]
 [ext_resource type="Texture2D" uid="uid://cc7prgpp3unok" path="res://Sprites/UI Elements/BTN_Play/play_btn_1.png" id="4_fdf6w"]
@@ -8,6 +9,9 @@
 [ext_resource type="Texture2D" uid="uid://cem0yjc3xuork" path="res://Sprites/UI Elements/BTN_Help/help_btn.png" id="6_bnuwy"]
 [ext_resource type="Texture2D" uid="uid://db0ld0enwvocy" path="res://Sprites/UI Elements/BTN_Help/help_btn_2.png" id="7_vpi4t"]
 [ext_resource type="Texture2D" uid="uid://dr4p18cdax78y" path="res://Sprites/UI Elements/BTN_Help/help_btn_1.png" id="8_qj7h2"]
+[ext_resource type="Texture2D" uid="uid://b4l757e3x8c6j" path="res://Sprites/UI Elements/BTN_Quit/quit_btn.png" id="9_qown1"]
+[ext_resource type="Texture2D" uid="uid://b4y6tojiheuup" path="res://Sprites/UI Elements/BTN_Quit/quit_btn_2.png" id="10_o6dq4"]
+[ext_resource type="Texture2D" uid="uid://dkgm4ggs6wuke" path="res://Sprites/UI Elements/BTN_Quit/quit_btn_1.png" id="11_lur66"]
 
 [node name="Menu UI" type="Control" unique_id=1980670348]
 layout_mode = 3
@@ -16,6 +20,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_o6dq4")
 
 [node name="background" type="TextureRect" parent="." unique_id=1372654590]
 layout_mode = 1
@@ -28,9 +33,9 @@ texture = ExtResource("1_dtjgx")
 [node name="logo" type="TextureRect" parent="." unique_id=1954716161]
 layout_mode = 0
 offset_left = 136.0
-offset_top = 88.0
+offset_top = 75.0
 offset_right = 501.0
-offset_bottom = 238.0
+offset_bottom = 225.0
 texture = ExtResource("2_1mgf4")
 
 [node name="Main Menu Buttons" type="VBoxContainer" parent="." unique_id=360154396]
@@ -40,12 +45,13 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -110.0
-offset_top = -8.0
-offset_right = 110.0
-offset_bottom = 206.0
+offset_left = -134.0
+offset_top = 22.0
+offset_right = 86.0
+offset_bottom = 203.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/separation = 8
 
 [node name="Play Button" type="TextureButton" parent="Main Menu Buttons" unique_id=1583877008]
 layout_mode = 2
@@ -60,3 +66,11 @@ layout_mode = 2
 texture_normal = ExtResource("6_bnuwy")
 texture_pressed = ExtResource("7_vpi4t")
 texture_hover = ExtResource("8_qj7h2")
+
+[node name="Quit Button" type="TextureButton" parent="Main Menu Buttons" unique_id=1563301027]
+layout_mode = 2
+texture_normal = ExtResource("9_qown1")
+texture_pressed = ExtResource("10_o6dq4")
+texture_hover = ExtResource("11_lur66")
+
+[connection signal="pressed" from="Main Menu Buttons/Play Button" to="." method="_on_play_button_pressed"]
