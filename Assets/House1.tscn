@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c73mic10apc5r"]
 
-[ext_resource type="Script" uid="uid://cqgajg1cgq362" path="res://Assets/house.gd" id="1_1ko8x"]
+[ext_resource type="Script" uid="uid://cqgajg1cgq362" path="res://Scripts/house.gd" id="1_1ko8x"]
 [ext_resource type="Texture2D" uid="uid://c6jvra7qwdvyd" path="res://Sprites/Houses/House-1.png" id="1_6oopk"]
 [ext_resource type="Texture2D" uid="uid://mt5d7srhvdiq" path="res://Sprites/Game Objects/Present Icons-Sheet.png" id="1_f2o6m"]
 
@@ -80,6 +80,7 @@ shape = SubResource("RectangleShape2D_gy4s5")
 one_way_collision = true
 
 [node name="Present Deposit Trigger" type="Area2D" parent="." unique_id=1867312248]
+collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Present Deposit Trigger" unique_id=844968671]
 position = Vector2(552, 95)
