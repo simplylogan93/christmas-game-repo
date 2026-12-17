@@ -8,6 +8,9 @@ size = Vector2(634, 61.5)
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_2xexk"]
 load_path = "res://.godot/imported/Game Objects.png-e1eb09c1fd273ec524440ad63ef64549.ctex"
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_awwja"]
+size = Vector2(47, 492)
+
 [node name="House2" type="Node2D" unique_id=1844270257]
 
 [node name="House Sprite" type="Sprite2D" parent="." unique_id=55957996]
@@ -28,3 +31,11 @@ position = Vector2(320, 58)
 texture = SubResource("CompressedTexture2D_2xexk")
 region_enabled = true
 region_rect = Rect2(5, 80, 556, 81)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=940143837]
+position = Vector2(650, 7)
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=764879812]
+position = Vector2(8, 23)
+shape = SubResource("RectangleShape2D_awwja")

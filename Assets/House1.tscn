@@ -1,6 +1,44 @@
 [gd_scene format=3 uid="uid://c73mic10apc5r"]
 
+[ext_resource type="Script" uid="uid://cqgajg1cgq362" path="res://Assets/house.gd" id="1_1ko8x"]
 [ext_resource type="Texture2D" uid="uid://c6jvra7qwdvyd" path="res://Sprites/Houses/House-1.png" id="1_6oopk"]
+[ext_resource type="Texture2D" uid="uid://mt5d7srhvdiq" path="res://Sprites/Game Objects/Present Icons-Sheet.png" id="1_f2o6m"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ko8x"]
+atlas = ExtResource("1_f2o6m")
+region = Rect2(0, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kf2d0"]
+atlas = ExtResource("1_f2o6m")
+region = Rect2(80, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dfghi"]
+atlas = ExtResource("1_f2o6m")
+region = Rect2(160, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gvkuk"]
+atlas = ExtResource("1_f2o6m")
+region = Rect2(240, 0, 80, 80)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_awwja"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1ko8x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kf2d0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dfghi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gvkuk")
+}],
+"loop": 1,
+"name": &"colour",
+"speed": 5.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u4nar"]
 size = Vector2(634, 61.5)
@@ -8,9 +46,19 @@ size = Vector2(634, 61.5)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gy4s5"]
 size = Vector2(115, 31.5)
 
-[node name="House1" type="Node2D" unique_id=1844270257]
+[sub_resource type="CircleShape2D" id="CircleShape2D_awwja"]
+radius = 81.7435
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=55957996]
+[node name="House1" type="Node2D" unique_id=1844270257]
+script = ExtResource("1_1ko8x")
+
+[node name="Present Icon" type="AnimatedSprite2D" parent="." unique_id=703727262]
+z_index = -1
+position = Vector2(555, -50)
+sprite_frames = SubResource("SpriteFrames_awwja")
+animation = &"colour"
+
+[node name="House" type="Sprite2D" parent="." unique_id=55957996]
 z_index = -1
 position = Vector2(-3, 0)
 texture = ExtResource("1_6oopk")
@@ -30,3 +78,11 @@ position = Vector2(-3, 3)
 position = Vector2(557.5, 25.25)
 shape = SubResource("RectangleShape2D_gy4s5")
 one_way_collision = true
+
+[node name="Present Deposit Trigger" type="Area2D" parent="." unique_id=1867312248]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Present Deposit Trigger" unique_id=844968671]
+position = Vector2(552, 95)
+shape = SubResource("CircleShape2D_awwja")
+
+[connection signal="body_entered" from="Present Deposit Trigger" to="." method="_on_present_deposit_trigger_body_entered"]
