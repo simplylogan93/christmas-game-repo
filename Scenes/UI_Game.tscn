@@ -22,8 +22,9 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("1_tjynm")
 
-[node name="Cookie Title" type="Label" parent="." unique_id=840844108]
-layout_mode = 0
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1527752442]
+
+[node name="Cookie Title" type="Label" parent="CanvasLayer" unique_id=840844108]
 offset_left = 443.0
 offset_top = 26.0
 offset_right = 584.0
@@ -32,7 +33,7 @@ text = "COOKIES"
 label_settings = SubResource("LabelSettings_gy4s5")
 horizontal_alignment = 2
 
-[node name="Cookie Count" type="Label" parent="Cookie Title" unique_id=1749950586]
+[node name="Cookie Count" type="Label" parent="CanvasLayer/Cookie Title" unique_id=1749950586]
 layout_mode = 0
 offset_left = 153.0
 offset_right = 195.0

@@ -1,6 +1,6 @@
 extends Control
 
-@onready var cookie_count: Label = $"Cookie Title/Cookie Count"
+@onready var cookie_count: Label = $"CanvasLayer/Cookie Title/Cookie Count"
 var counter_cookies: int = 0
 
 func updateCount() -> void:

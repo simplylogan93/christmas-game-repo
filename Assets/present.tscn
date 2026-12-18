@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://cc4lggd72jwvd"]
+
+[ext_resource type="Texture2D" uid="uid://dcxxu30yi4g01" path="res://Sprites/Game Objects/Presents/Present-Green.png" id="1_4be8e"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u4nar"]
+
+[sub_resource type="Animation" id="Animation_xp8dm"]
+resource_name = "Present Deposit"
+length = 0.56666666
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.18333334, 0.36666667, 0.5249999, 0.53333336),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -84), Vector2(0, -79), Vector2(0, -62), Vector2(0, -33)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.18333334, 0.36666667, 0.5249999, 0.53333336),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.8428571, 0.8428571), Vector2(0.8428571, 0.8428571), Vector2(0.6857143, 0.6857143), Vector2(0.6857143, 0.6857143)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite2D:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.36666667, 0.53333336),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_4be8e"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.6857143, 0.6857143)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite2D:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ab5ij"]
+_data = {
+&"Present Deposit": SubResource("Animation_xp8dm"),
+&"RESET": SubResource("Animation_4be8e")
+}
+
+[node name="Present" type="AnimatedSprite2D" unique_id=1599897234]
+sprite_frames = SubResource("SpriteFrames_u4nar")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1936758987]
+modulate = Color(1, 1, 1, 0)
+scale = Vector2(0.6857143, 0.6857143)
+texture = ExtResource("1_4be8e")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1559137888]
+libraries/ = SubResource("AnimationLibrary_ab5ij")
+autoplay = &"Present Deposit"
