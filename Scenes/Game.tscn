@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://dy1ufs45ejufi" path="res://Scenes/UI_Game.tscn" id="1_71axn"]
 [ext_resource type="PackedScene" uid="uid://cw4xx71yn5pfb" path="res://Assets/cookie_collectable.tscn" id="1_bf53h"]
 [ext_resource type="PackedScene" uid="uid://by037t7m7i4dj" path="res://Scenes/Santa.tscn" id="1_fgofq"]
-[ext_resource type="PackedScene" uid="uid://cc4lggd72jwvd" path="res://Assets/present.tscn" id="2_71axn"]
 [ext_resource type="PackedScene" uid="uid://ydlnxetiqnmn" path="res://Assets/House2.tscn" id="2_fgofq"]
 [ext_resource type="Texture2D" uid="uid://l1i7u4k3bfhg" path="res://Sprites/Backgrounds/Level Background - Sky.png" id="3_b2bpf"]
 [ext_resource type="Texture2D" uid="uid://dlyq42fw6h8yw" path="res://Sprites/Backgrounds/Level Background - Buildings.png" id="4_7lihs"]
@@ -25,9 +24,6 @@ offset_right = 81.0
 offset_bottom = -278.0
 
 [node name="Level" type="Node2D" parent="." unique_id=2040420926]
-
-[node name="Present" parent="Level" unique_id=1599897234 instance=ExtResource("2_71axn")]
-position = Vector2(118, 72)
 
 [node name="Collectables 3" type="Node2D" parent="Level" unique_id=818763016]
 

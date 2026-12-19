@@ -40,3 +40,20 @@ offset_right = 195.0
 offset_bottom = 45.0
 text = "0"
 label_settings = SubResource("LabelSettings_gy4s5")
+
+[node name="Present Title" type="Label" parent="CanvasLayer" unique_id=1509421279]
+offset_left = -1.0
+offset_top = 26.0
+offset_right = 140.0
+offset_bottom = 71.0
+text = "PRESENTS"
+label_settings = SubResource("LabelSettings_gy4s5")
+horizontal_alignment = 2
+
+[node name="Present Count" type="Label" parent="CanvasLayer/Present Title" unique_id=1108969532]
+layout_mode = 0
+offset_left = 158.0
+offset_right = 200.0
+offset_bottom = 45.0
+text = "0"
+label_settings = SubResource("LabelSettings_gy4s5")
