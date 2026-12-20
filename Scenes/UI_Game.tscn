@@ -1,13 +1,11 @@
 [gd_scene format=3 uid="uid://dy1ufs45ejufi"]
 
 [ext_resource type="Script" uid="uid://c3rbs7y8ioj5h" path="res://Scripts/ui_game.gd" id="1_tjynm"]
-
-[sub_resource type="SystemFont" id="SystemFont_do34g"]
-subpixel_positioning = 0
+[ext_resource type="FontFile" uid="uid://darfxrtvvxr4y" path="res://Fonts/Pixeled.ttf" id="2_p6tfs"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_gy4s5"]
-font = SubResource("SystemFont_do34g")
-font_size = 25
+font = ExtResource("2_p6tfs")
+font_size = 15
 
 [node name="Game UI" type="Control" unique_id=982083642]
 z_index = 2
@@ -25,9 +23,9 @@ script = ExtResource("1_tjynm")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1527752442]
 
 [node name="Cookie Title" type="Label" parent="CanvasLayer" unique_id=840844108]
-offset_left = 443.0
+offset_left = 436.0
 offset_top = 26.0
-offset_right = 584.0
+offset_right = 577.0
 offset_bottom = 71.0
 text = "COOKIES"
 label_settings = SubResource("LabelSettings_gy4s5")
@@ -35,11 +33,12 @@ horizontal_alignment = 2
 
 [node name="Cookie Count" type="Label" parent="CanvasLayer/Cookie Title" unique_id=1749950586]
 layout_mode = 0
-offset_left = 153.0
-offset_right = 195.0
+offset_left = 141.0
+offset_right = 183.0
 offset_bottom = 45.0
 text = "0"
 label_settings = SubResource("LabelSettings_gy4s5")
+horizontal_alignment = 2
 
 [node name="Present Title" type="Label" parent="CanvasLayer" unique_id=1509421279]
 offset_left = -1.0
