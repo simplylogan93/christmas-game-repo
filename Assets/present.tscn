@@ -6,7 +6,7 @@
 
 [sub_resource type="Animation" id="Animation_xp8dm"]
 resource_name = "Present Deposit"
-length = 0.56666666
+length = 0.9166667
 step = 0.016666668
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -15,10 +15,10 @@ tracks/0/path = NodePath("Sprite2D:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.18333334, 0.36666667, 0.5249999, 0.53333336),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.35000002, 0.53333336, 0.85),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
-"values": [Vector2(0, 0), Vector2(0, -84), Vector2(0, -79), Vector2(0, -62), Vector2(0, -33)]
+"values": [Vector2(0, -23), Vector2(0, -104), Vector2(0, -104), Vector2(0, -62)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -27,10 +27,10 @@ tracks/1/path = NodePath("Sprite2D:scale")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.18333334, 0.36666667, 0.5249999, 0.53333336),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.35, 0.5333333, 0.85),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
-"values": [Vector2(1, 1), Vector2(0.8428571, 0.8428571), Vector2(0.8428571, 0.8428571), Vector2(0.6857143, 0.6857143), Vector2(0.6857143, 0.6857143)]
+"values": [Vector2(1, 1), Vector2(0.8428571, 0.8428571), Vector2(0.8428571, 0.8428571), Vector2(0.6857143, 0.6857143)]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -39,7 +39,7 @@ tracks/2/path = NodePath("Sprite2D:modulate")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0.36666667, 0.53333336),
+"times": PackedFloat32Array(0.53333336, 0.85),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
