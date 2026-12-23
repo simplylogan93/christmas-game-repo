@@ -2,9 +2,13 @@
 
 [ext_resource type="Script" uid="uid://dtd38esc420a0" path="res://Scripts/Santa.gd" id="1_l153n"]
 [ext_resource type="Texture2D" uid="uid://b6w7vg6u8cqul" path="res://Sprites/Santa/Santa Idle-Sheet.png" id="2_l153n"]
+[ext_resource type="Texture2D" uid="uid://dcxxu30yi4g01" path="res://Sprites/Game Objects/Presents/Present-Green.png" id="2_p58ir"]
+[ext_resource type="Texture2D" uid="uid://c0cxexemcr0l" path="res://Sprites/Game Objects/Presents/Present-Orange.png" id="3_0ym8c"]
 [ext_resource type="Texture2D" uid="uid://d6rsllykvipy" path="res://Sprites/Santa/Santa Run-Sheet.png" id="3_7mwh8"]
 [ext_resource type="Texture2D" uid="uid://bvbdye36ecnhg" path="res://Sprites/Santa/Santa Jump-Sheet.png" id="3_p8m0x"]
+[ext_resource type="Texture2D" uid="uid://ciilkdtni70s6" path="res://Sprites/Game Objects/Presents/Present-Pink.png" id="4_432ik"]
 [ext_resource type="Texture2D" uid="uid://bipu6xpswk1ek" path="res://Sprites/Santa/Santa Stuck-Sheet.png" id="5_l153n"]
+[ext_resource type="Texture2D" uid="uid://31cctvjpwv0x" path="res://Sprites/Game Objects/Presents/Present-Yellow.png" id="5_xrbvt"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_e8qu4"]
 radius = 25.0
@@ -322,6 +326,7 @@ _data = {
 collision_layer = 2
 collision_mask = 13
 script = ExtResource("1_l153n")
+presentSprites = Array[Texture2D]([ExtResource("2_p58ir"), ExtResource("3_0ym8c"), ExtResource("4_432ik"), ExtResource("5_xrbvt")])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=929764746]
 position = Vector2(0, 3)
@@ -335,3 +340,6 @@ animation = &"Idle"
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=393263002]
 libraries/ = SubResource("AnimationLibrary_7em21")
 autoplay = &"Idle"
+
+[node name="Present Spawn Point" type="Marker2D" parent="." unique_id=1757371147]
+position = Vector2(0, 1)

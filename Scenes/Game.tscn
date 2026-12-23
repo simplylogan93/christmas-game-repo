@@ -19,9 +19,9 @@ position = Vector2(-7, 504)
 [node name="UI" parent="." unique_id=982083642 instance=ExtResource("1_71axn")]
 unique_name_in_owner = true
 offset_left = -19.0
-offset_top = -278.0
+offset_top = -277.0
 offset_right = 81.0
-offset_bottom = -278.0
+offset_bottom = -277.0
 
 [node name="Level" type="Node2D" parent="." unique_id=2040420926]
 
