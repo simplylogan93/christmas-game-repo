@@ -14,6 +14,9 @@
 radius = 25.0
 height = 74.0
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_u4nar"]
+radius = 27.0
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_tjn0h"]
 atlas = ExtResource("2_l153n")
 region = Rect2(0, 0, 80, 80)
@@ -332,6 +335,14 @@ presentSprites = Array[Texture2D]([ExtResource("2_p58ir"), ExtResource("3_0ym8c"
 position = Vector2(0, 3)
 shape = SubResource("CapsuleShape2D_e8qu4")
 
+[node name="Hitbox" type="Area2D" parent="." unique_id=206988938]
+z_index = -1
+position = Vector2(1, 8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=637172497]
+shape = SubResource("CircleShape2D_u4nar")
+debug_color = Color(0.66870517, 0.51043904, 5.7756904e-07, 0.41960785)
+
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1797238808]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_hh3u5")
@@ -343,3 +354,6 @@ autoplay = &"Idle"
 
 [node name="Present Spawn Point" type="Marker2D" parent="." unique_id=1757371147]
 position = Vector2(0, 1)
+
+[connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]
+[connection signal="body_exited" from="Hitbox" to="." method="_on_hitbox_body_exited"]

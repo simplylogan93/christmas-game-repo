@@ -25,6 +25,14 @@ offset_bottom = -277.0
 
 [node name="Level" type="Node2D" parent="." unique_id=2040420926]
 
+[node name="Santa" parent="Level" unique_id=688373387 instance=ExtResource("1_fgofq")]
+position = Vector2(108, 62)
+
+[node name="Camera2D" type="Camera2D" parent="Level/Santa" unique_id=921172404]
+position = Vector2(192, -96)
+limit_bottom = 1297
+position_smoothing_speed = 10.0
+
 [node name="Collectables 3" type="Node2D" parent="Level" unique_id=818763016]
 
 [node name="Cookie Collectable" parent="Level/Collectables 3" unique_id=1886384318 instance=ExtResource("1_bf53h")]
@@ -98,14 +106,6 @@ metadata/_edit_lock_ = true
 [node name="House7" parent="Level" unique_id=496804399 instance=ExtResource("2_fgofq")]
 position = Vector2(5257, 2)
 metadata/_edit_lock_ = true
-
-[node name="Santa" parent="Level" unique_id=688373387 instance=ExtResource("1_fgofq")]
-position = Vector2(108, 62)
-
-[node name="Camera2D" type="Camera2D" parent="Level/Santa" unique_id=921172404]
-position = Vector2(192, -96)
-limit_bottom = 1297
-position_smoothing_speed = 10.0
 
 [node name="Kill Zone" parent="Level" unique_id=977396365 instance=ExtResource("6_fgofq")]
 position = Vector2(2168, 241)

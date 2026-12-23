@@ -73,16 +73,18 @@ func _physics_process(delta):
 			velocity.x = move_toward(velocity.x, 0, SPEED)
 
 	move_and_slide()
-	
-	# Collision Detection
-	for i in get_slide_collision_count():
-		# Check for collision
-		var collision := get_slide_collision(i)
-		# Get the collider you collided with
-		var collider := collision.get_collider()
-		# Null check and check collider name
-		if collider and collider.name == "Present Zone":
-			print("You're in a present zone!")
 
 		
 	
+
+
+func _on_hitbox_body_entered(body: Node2D) -> void:
+	if body.name == "Present Zone":
+		canDepositPresent = true
+		print("You can collect presents!")
+
+
+func _on_hitbox_body_exited(body: Node2D) -> void:
+	if body.name == "Present Zone":
+		canDepositPresent = false
+		print("You cannot collect presents!")
